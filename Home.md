@@ -1,1 +1,2 @@
-Welcome to the chinese-edition wiki!
+# 编辑指南
+
